@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viz 1: The World at a Glance</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #fafafa; }
+    #chart { width: 100vw; height: 100vh; }
+    .back { position: fixed; top: 1rem; left: 1rem; z-index: 100; }
+    .back a { color: #333; text-decoration: none; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="back"><a href="/">&larr; Back</a></div>
+  <div id="chart"></div>
+  <script type="module" src="/src/viz1/main.js"></script>
+</body>
+</html>
